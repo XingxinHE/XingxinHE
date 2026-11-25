@@ -55,11 +55,11 @@ A philomath of digital geometry with AEC background.
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [What is the Cross Entropy Method in Policy Search?](https://blog.xingxinhe.com/2026/11/what-is-the-cross-entropy-method-in-policy-search/)
+- [HKUST PhD Chronicle, Week 66, 4 x Robots Control &amp; Handover](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-066-4-x-robots-control-handover/)
+- [HKUST PhD Chronicle, Week 65, OSCBF Bugs?](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-065-oscbf-bugs/)
 - [Monte Carlo Policy Evaluation in Continuous RL](https://blog.xingxinhe.com/2026/11/monte-carlo-policy-evaluation-in-continuous-rl/)
 - [HKUST PhD Chronicle, Week 64, Robotiq Gripper and Techno 293](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-064-robotiq-gripper-and-techno-293/)
-- [HKUST PhD Chronicle, Week 63, Bimanual Teleop &amp; CycloneDDS](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-063-bimanual-teleop-and-cyclonedds/)
-- [HKUST PhD Chronicle, Week 62, First Time on the Harness](https://blog.xingxinhe.com/2026/10/phd-chronicle-week-062-first-time-on-the-harness/)
-- [How to Approximate Value Functions with Linear Regression?](https://blog.xingxinhe.com/2026/10/how-to-approximate-value-functions-with-linear-regression/)
 <!-- BLOG-POST-LIST:END -->
 
 
