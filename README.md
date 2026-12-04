@@ -55,11 +55,11 @@ A philomath of digital geometry with AEC background.
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [What is a Wrench in Robotics? From Textbook to libfranka](https://blog.xingxinhe.com/2026/11/what-is-a-wrench-in-robotics-from-textbook-to-libfranka/)
+- [HKUST PhD Chronicle, Week 67, Handover &amp; Hackathon Surprises](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-067-handover-hackathon-surprises/)
 - [What is the Cross Entropy Method in Policy Search?](https://blog.xingxinhe.com/2026/11/what-is-the-cross-entropy-method-in-policy-search/)
 - [HKUST PhD Chronicle, Week 66, 4 x Robots Control &amp; Handover](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-066-4-x-robots-control-handover/)
 - [HKUST PhD Chronicle, Week 65, OSCBF Bugs?](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-065-oscbf-bugs/)
-- [Monte Carlo Policy Evaluation in Continuous RL](https://blog.xingxinhe.com/2026/11/monte-carlo-policy-evaluation-in-continuous-rl/)
-- [HKUST PhD Chronicle, Week 64, Robotiq Gripper and Techno 293](https://blog.xingxinhe.com/2026/11/phd-chronicle-week-064-robotiq-gripper-and-techno-293/)
 <!-- BLOG-POST-LIST:END -->
 
 
